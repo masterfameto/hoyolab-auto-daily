@@ -1,8 +1,8 @@
 name: Latest version
 
 on:
-  schedule:
-    - cron: "0 18 * * *" # scheduled at 06:00 (UTC+8) everyday
+  # schedule:
+    # - cron: "0 18 * * *" # scheduled at 06:00 (UTC+8) everyday
   workflow_dispatch:
 
 permissions: {}
